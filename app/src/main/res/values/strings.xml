@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Guitarkids_Action</string>
+    <string name="welcome_message">기타 히어로 시뮬레이터</string>
+    <string name="start_listening">공연 시작</string>
+    <string name="stop_listening">공연 종료</string>
+    <string name="subscribers_count">총 구독자 수: %1$d</string>
+    <string name="session_gain">오늘의 신규 구독자: +%1$d</string>
+    <string name="listening_status">상태: %1$s</string>
+    <string name="status_idle">연주 준비 완료!</string>
+    <string name="status_listening">첫 음을 기다리는 중...</string>
+    <string name="status_playing">관객들이 열광하고 있습니다!</string>
+    <string name="feedback_final">환상적인 공연이었어요! %1$d명의 새로운 팬이 생겼습니다!</string>
+    <string name="happy_people">🥳 👏 🎸 🤩 👏 🎸 🥳</string>
+</resources>
